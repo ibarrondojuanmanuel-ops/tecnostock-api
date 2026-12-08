@@ -25,9 +25,18 @@ Para realizar las pruebas utilicé Postman. El código se encuentra alojado en G
 
 ## Organización del proyecto
 
-El código está dividido en diferentes carpetas, siguiendo la arquitectura por capas 
+El código está dividido en diferentes carpetas, siguiendo la arquitectura por capas trabajada durante el curso.
+
+`config`: configuración y conexión con Firebase.
+`routes`: definición de las rutas de la API.
+`controllers`: recepción de solicitudes y envío de respuestas.
+`services`: lógica de productos y autenticación.
+`models`: operaciones con la base de datos.
+`middlewares`: validación de tokens y permisos de acceso.
 
 El archivo `index.js` es el punto de entrada de la aplicación.
+
+Dentro de la carpeta `services` se encuentran los archivos `products.service.js` y `auth.service.js`, que permiten separar la lógica de los controladores.
 
 ## Base de datos
 
@@ -156,6 +165,8 @@ https://tecnostock-api.vercel.app/
 Para consultar los productos directamente desde el navegador:
 
 https://tecnostock-api.vercel.app/api/products
+
+Para el despliegue utilicé Vercel, incorporando el archivo `vercel.json` para establecer la configuración del framework Express.
 
 ## Comentario final
 
